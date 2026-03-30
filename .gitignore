@@ -23,6 +23,7 @@ __MACOSX/
 # Database
 *.db
 *.sqlite
+data/
 
 # Environment
 .env
@@ -30,3 +31,7 @@ __MACOSX/
 
 # OS
 Thumbs.db
+
+# Production
+*.log
+logs/
